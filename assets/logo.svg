@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+  <title id="title">Hookmaxxing</title>
+  <desc id="desc">A sharp black and acid green wordmark with a target replacing the letter O.</desc>
+  <rect width="1120" height="320" rx="28" fill="#0d0d0d"/>
+  <path d="M64 50h16v220H64zM1040 50h16v220h-16z" fill="#c8ff33"/>
+  <circle cx="195" cy="160" r="58" fill="none" stroke="#c8ff33" stroke-width="13"/>
+  <circle cx="195" cy="160" r="17" fill="#c8ff33"/>
+  <path d="M195 76v38M195 206v38M111 160h38M241 160h38" stroke="#f5f2e8" stroke-width="8"/>
+  <text x="300" y="185" fill="#f5f2e8" font-family="Arial Black, Arial, sans-serif" font-size="94" font-weight="900" letter-spacing="-5">HOOKMAXXING</text>
+  <text x="304" y="231" fill="#c8ff33" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" letter-spacing="4">ONE IDEA. BRING RECEIPTS.</text>
+</svg>

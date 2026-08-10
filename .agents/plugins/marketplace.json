@@ -1,0 +1,21 @@
+{
+  "name": "hookmaxxing",
+  "interface": {
+    "displayName": "Hookmaxxing"
+  },
+  "plugins": [
+    {
+      "name": "hookmaxxing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yerdaulet-damir/hookmaxxing.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

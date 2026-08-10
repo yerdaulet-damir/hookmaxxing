@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hookmaxxing",
+  "description": "Makes your agent disgustingly good at hooks without inventing receipts.",
+  "owner": {
+    "name": "Damir Yerdaulet",
+    "url": "https://github.com/yerdaulet-damir"
+  },
+  "plugins": [
+    {
+      "name": "hookmaxxing",
+      "description": "One viewer, one argument, truthful contrast, visible proof.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

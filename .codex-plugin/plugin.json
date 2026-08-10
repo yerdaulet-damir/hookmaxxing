@@ -1,0 +1,31 @@
+{
+  "name": "hookmaxxing",
+  "version": "1.0.0",
+  "description": "Makes your agent disgustingly good at specific, truthful, provable hooks.",
+  "author": {
+    "name": "Damir Yerdaulet",
+    "url": "https://github.com/yerdaulet-damir"
+  },
+  "homepage": "https://github.com/yerdaulet-damir/hookmaxxing",
+  "repository": "https://github.com/yerdaulet-damir/hookmaxxing",
+  "license": "MIT",
+  "keywords": ["copywriting", "hooks", "marketing", "video", "developer-content"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hookmaxxing",
+    "shortDescription": "Write hooks that bring receipts",
+    "longDescription": "Evidence-first hook writing for video, ads, social posts, landing pages, email, and developer content.",
+    "developerName": "Damir Yerdaulet",
+    "category": "Productivity",
+    "capabilities": ["Instructions"],
+    "websiteURL": "https://github.com/yerdaulet-damir/hookmaxxing",
+    "defaultPrompt": [
+      "Use Hookmaxxing to rewrite this opening.",
+      "Diagnose why this hook feels generic.",
+      "Plan the first frame and spoken hook for this video."
+    ],
+    "brandColor": "#0d0d0d",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
