@@ -189,9 +189,12 @@ The original `disgustinglygood.mp4` seed reel told us which four lines to
 investigate. A separate local pack of 11 short-form videos added lessons about
 immediate text hooks, mid-story entry, iteration, format families, ordinary
 transition words, and why a hook bank should teach mechanisms instead of
-supplying copy-paste lines. The repository contains derived notes, timestamps,
-and source links where available. It does not publish downloaded videos or full
-transcripts.
+supplying copy-paste lines. Four additional image sheets contributed roughly 80
+template prompts across instant attention, storytelling, utility, and beginner
+education; a fifth image was a comment-gated CTA, not a hook reference. The
+repository contains derived notes, timestamps, and source links where available.
+It does not publish downloaded videos, full transcripts, or unlicensed source
+images.
 
 ### Is there a 200-reel or 2,200-hook database bundled here?
 
@@ -205,6 +208,7 @@ Current reference coverage is therefore:
 1 seed reel
 + 4 full public source studies
 + 11 local short-form videos represented by derived notes
++ 4 local hook-template sheets represented by derived mechanisms
 + 6 reusable contrast archetypes
 + 0 bundled rows in the private hook database
 ```

@@ -12,8 +12,9 @@ payoff.
 3. [Recognition openings](#recognition-openings)
 4. [Teaching openings](#teaching-openings)
 5. [Compression and rhythm](#compression-and-rhythm)
-6. [Multimodal opening sequences](#multimodal-opening-sequences)
-7. [Diagnostic rewrites](#diagnostic-rewrites)
+6. [Template detox](#template-detox)
+7. [Multimodal opening sequences](#multimodal-opening-sequences)
+8. [Diagnostic rewrites](#diagnostic-rewrites)
 
 ## Six contrast archetypes
 
@@ -179,6 +180,59 @@ Then run these edits:
 
 Do not compress away necessary proof or human rhythm. The goal is a clean
 argument, not telegram copy.
+
+## Template detox
+
+Fill-in-the-blank banks are useful for coverage, not finished copy. Treat each
+line as a prompt for a content job, then discard its surface wording.
+
+Four common families appear in the user-provided template sheets:
+
+| Family | Useful job | Typical failure |
+|---|---|---|
+| Instant attention | call out a mistake, contradiction, diagnosis, or alternative | fake secrecy, universal claims, vague transformation |
+| Story and mindset | enter at failure, belief revision, near-quit moment, or earned lesson | invented vulnerability and generic revelation |
+| Tips, tools, and process | promise a bounded list, checklist, workflow, shortcut, or measurement method | unsupported time savings and interchangeable productivity language |
+| Beginner and how-to | reduce overwhelm, show the first system, name a trap, or compress a sequence | broad category labels and authority without a demonstrated method |
+
+Do not fill the blank first. Extract the job, close the template, and rebuild
+the sentence from these inputs:
+
+```text
+one exact viewer situation
++ one observable object or event
++ one mechanism or decision
++ one receipt
++ one body payoff
+```
+
+Then run five tests:
+
+1. **Truth:** did the event, result, failure, or routine actually happen?
+2. **Ownability:** could a competitor publish the line unchanged?
+3. **Mechanism:** does the hook explain or open a concrete reason to continue?
+4. **Receipt:** can the first frames show the object, test, screenshot, or result?
+5. **Voice:** would this creator say the sentence aloud without performing a
+   generic content persona?
+
+Delete unsupported intensifiers such as `changed everything`, `real secret`,
+`overnight`, `everyone`, and `once and for all`. Replace them with the actual
+change, boundary, or evidence. Do not manufacture a personal failure because a
+story template asks for one.
+
+Example transformation:
+
+```text
+Template job: simplify a beginner workflow
+User truth: Telegram and terminal share one Hermes agent core
+Ownable hook: Telegram and terminal look like separate agents, but Hermes
+routes both through one shared core.
+Receipt: architecture diagram plus both clients running
+```
+
+Taste is selection under constraint. Generate across several jobs, but keep
+the line whose truth, visual proof, rhythm, and creator voice reinforce the same
+argument. Variety is not permission to publish every family.
 
 ## Multimodal opening sequences
 

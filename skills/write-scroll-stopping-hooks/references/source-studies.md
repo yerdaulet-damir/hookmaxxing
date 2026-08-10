@@ -1,4 +1,4 @@
-# Source Studies: Four Hook and Copywriting Lessons
+# Source Studies: Hook and Copywriting Lessons
 
 These are derived notes, not full transcripts. Timestamps refer to the canonical
 YouTube videos. `Source claim` means the creator says it; `Observed` means it is
@@ -13,6 +13,8 @@ visible/audible in the downloaded video; `Inference` means this playbook derives
 5. [Harry Dry — concrete, falsifiable, ownable](#harry-dry--concrete-falsifiable-ownable)
 6. [Combined doctrine and tensions](#combined-doctrine-and-tensions)
 7. [Reference chain](#reference-chain)
+8. [Local short-form reference pack](#local-short-form-reference-pack)
+9. [Local hook-template sheets](#local-hook-template-sheets)
 
 ## Seed reel
 
@@ -598,3 +600,24 @@ The useful observations were:
 Derived rule: preserve the relationship between adjacent thoughts. Compress
 repetition and filler, but keep the ordinary word that carries a real contrast,
 cause, consequence, qualification, or sequence.
+
+## Local hook-template sheets
+
+Five additional user-provided images were inspected: four handwritten sheets
+containing roughly 80 fill-in-the-blank prompts and one comment-gated CTA. The
+four sheets group prompts into instant attention, story and mindset, practical
+tips/tools, and beginner how-to content.
+
+**Observed:** the collection provides broad coverage of content jobs, including
+mistake warnings, belief revision, near-quit stories, routines, checklists,
+automation, beginner traps, and start-to-finish workflows. It also repeats weak
+surface devices such as universal claims, hidden truths, overnight results, and
+unspecified life-changing transformations.
+
+**Inference:** use the sheets to ensure structural variety, then remove their
+wording and rebuild from the creator's facts. A blank is not audience research,
+and a template cannot supply proof, lived experience, or voice. The CTA image is
+a lead-capture mechanic rather than evidence about hook quality.
+
+These images have no attached performance data or preserved public source URL,
+so this study does not label the prompts as viral, proven, or causally effective.

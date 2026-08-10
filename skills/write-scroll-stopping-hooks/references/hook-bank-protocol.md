@@ -61,6 +61,23 @@ creator identity, platform metrics, publish dates, hook labels, or causal
 performance claims. Keep those in the source corpus when they matter; the bank
 is a lightweight retrieval index, not a social analytics warehouse.
 
+### Importing hook sheets from images
+
+An image full of prompts is not ready for direct import.
+
+1. Keep the original image local and record where it came from when known.
+2. Run OCR to create a draft sidecar text file.
+3. Compare every OCR line against the image; handwriting and punctuation often
+   produce silent errors.
+4. Remove headings, CTA slides, duplicate lines, and claims that are not hooks.
+5. Store one corrected prompt per line and import the sidecar file.
+6. Treat the imported lines as structural prompts with unknown performance, not
+   as proven winners.
+
+A CTA asking viewers to comment for more prompts belongs to distribution or
+lead capture. Do not mix it into the hook corpus merely because it appears in
+the same carousel.
+
 Only import material the user owns or is allowed to analyze. Keep source names
 so a retrieved line can be traced.
 
