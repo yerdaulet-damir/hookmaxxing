@@ -34,6 +34,33 @@ machine and is not committed. The importer accepts line-based text or Markdown,
 CSV, JSON, and JSONL. Use `--column hook` when a table uses an unusual field
 name.
 
+The database starts empty. Hookmaxxing does not bundle a 200-reel or 2,200-hook
+corpus. Never describe the tool as having studied those records unless the
+records are present, traceable, and audited.
+
+### Current schema
+
+The SQLite database stores one row per imported hook:
+
+```sql
+CREATE TABLE hooks (
+    id INTEGER PRIMARY KEY,
+    text TEXT NOT NULL,
+    canonical TEXT NOT NULL UNIQUE,
+    source TEXT NOT NULL
+);
+```
+
+- `text` preserves the imported line.
+- `canonical` lowercases it and removes punctuation for exact deduplication.
+- `source` records the local input path so the line can be traced on that
+  machine.
+
+The current bank does not store video files, thumbnails, full transcripts,
+creator identity, platform metrics, publish dates, hook labels, or causal
+performance claims. Keep those in the source corpus when they matter; the bank
+is a lightweight retrieval index, not a social analytics warehouse.
+
 Only import material the user owns or is allowed to analyze. Keep source names
 so a retrieved line can be traced.
 

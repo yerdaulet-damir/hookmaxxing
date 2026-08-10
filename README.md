@@ -95,8 +95,8 @@ perfect percentage.
 - Scores finalists without averaging away fatal problems such as no proof or a
   dishonest payoff.
 - Studies another niche video using a repeatable transcript plus visual protocol.
-- Searches a private local hook bank for mechanisms and structures without
-  committing the corpus or treating retrieved lines as finished copy.
+- Can search a user-provided private hook bank after it has been imported,
+  without committing the corpus or treating retrieved lines as finished copy.
 - Audits the connective tissue between thoughts, including `but`, `because`,
   `so`, `while`, and `then`, so compression does not turn into clipped AI copy.
 
@@ -152,7 +152,67 @@ skills/write-scroll-stopping-hooks/
 The folder is self-contained. Keep its `references/` directory beside
 `SKILL.md`.
 
-## Use a large hook bank
+## What is actually inside the skill
+
+The skill is not one giant prompt. It uses progressive disclosure, so the agent
+loads the operating procedure first and opens specialist references only when
+the task needs them.
+
+| File | What it contains | When the agent uses it |
+|---|---|---|
+| [`SKILL.md`](skills/write-scroll-stopping-hooks/SKILL.md) | The master workflow: body truth, audience language, contrast, visual proof, candidate generation, scoring, argument tree, measurement, and output format. | Every hook-writing or hook-diagnosis task. |
+| [`pattern-library.md`](skills/write-scroll-stopping-hooks/references/pattern-library.md) | Six contrast archetypes, evidence-first openings, recognition and teaching structures, multimodal sequences, rewrites, and failure modes. | When generating or diagnosing hook structures. |
+| [`source-studies.md`](skills/write-scroll-stopping-hooks/references/source-studies.md) | Timestamped studies of the seed reel, Hormozi, Mino Lee, Kallaway, Harry Dry, and the additional local short-form pack. Creator claims, direct observations, and our inferences are labeled separately. | When provenance or the reasoning behind a rule matters. |
+| [`human-flow-and-anti-slop.md`](skills/write-scroll-stopping-hooks/references/human-flow-and-anti-slop.md) | Natural transitions, causal chains, fragment tests, spoken rhythm, fake contrasts, abstract AI language, and the final human-flow check. | Before delivering publishable copy. |
+| [`hook-bank-protocol.md`](skills/write-scroll-stopping-hooks/references/hook-bank-protocol.md) | How to import, sample, label, retrieve, transform, and audit a large private corpus without copying it. | Only when a hook corpus is available. |
+| [`video-study-protocol.md`](skills/write-scroll-stopping-hooks/references/video-study-protocol.md) | How to preserve a source, inspect transcript plus frames, follow sub-lines, separate evidence from inference, and add a new lesson. | When studying another video. |
+| [`hook_bank.py`](skills/write-scroll-stopping-hooks/scripts/hook_bank.py) | Local SQLite import, deduplication, statistics, and keyword retrieval. | When the agent needs a large local bank. |
+| [`lint_copy.py`](skills/write-scroll-stopping-hooks/scripts/lint_copy.py) | Deterministic warnings for clipped logic, fragment stacks, binary reframes, long dashes, and generic AI filler. | During the final copy pass. |
+| [`openai.yaml`](skills/write-scroll-stopping-hooks/agents/openai.yaml) | The display name, short description, and default invocation shown by Codex. | Skill discovery and UI only. |
+
+The package also contains plugin manifests for Codex, Claude, Hermes, and Agent
+Skills-compatible hosts. Those files install the same skill; they do not contain
+a second copywriting brain.
+
+## Reference inventory
+
+The public evidence set currently contains four full source studies:
+
+| Source | What was extracted |
+|---|---|
+| [Alex Hormozi, Rule of One](https://www.youtube.com/watch?v=OyGKFhTf0go) | One central argument; every bullet, story, and fact must reinforce it. |
+| [Mino Lee, Copy / Understand / Maximize](https://www.youtube.com/watch?v=SVikuuB2vkU) | Reference-bank construction, mechanism annotation, one-viewer language, and the seven-part rewrite checklist. |
+| [Kallaway, six hook archetypes](https://www.youtube.com/watch?v=xnOe8aA9Pmw) | Contrast families, visual-first construction, and visual / spoken / text / sound alignment. |
+| [Harry Dry on How I Write](https://www.youtube.com/watch?v=TUMjnmfsPeM) | Concrete, falsifiable, ownable copy; facts, conflict, structure, and cutting. |
+
+The original `disgustinglygood.mp4` seed reel told us which four lines to
+investigate. A separate local pack of 11 short-form videos added lessons about
+immediate text hooks, mid-story entry, iteration, format families, ordinary
+transition words, and why a hook bank should teach mechanisms instead of
+supplying copy-paste lines. The repository contains derived notes, timestamps,
+and source links where available. It does not publish downloaded videos or full
+transcripts.
+
+### Is there a 200-reel or 2,200-hook database bundled here?
+
+No. We could not locate that corpus, so the public repository does not pretend
+to contain it. The bundled database starts empty and exists only after the user
+imports a file they own or are allowed to analyze.
+
+Current reference coverage is therefore:
+
+```text
+1 seed reel
++ 4 full public source studies
++ 11 local short-form videos represented by derived notes
++ 6 reusable contrast archetypes
++ 0 bundled rows in the private hook database
+```
+
+That distinction matters. A claim such as "studied 200 reels" should appear
+only after 200 traceable source records have actually been imported and audited.
+
+## Use a private hook bank
 
 If you have a CSV, JSON, JSONL, Markdown, or line-based text collection, import
 it into the local bank:
@@ -164,9 +224,26 @@ python3 skills/write-scroll-stopping-hooks/scripts/hook_bank.py search \
   "developer tutorial shared agent core" --limit 20
 ```
 
-The default database lives at `~/.hookmaxxing/hooks.sqlite3`. Retrieved hooks
-are references for studying audience callouts, contrast, proof, and sentence
-flow. The skill then drafts from your facts without copying the source line.
+The default database lives at `~/.hookmaxxing/hooks.sqlite3`. It is created on
+first use and is not part of this GitHub repository. Each imported hook becomes
+one row:
+
+| Column | Meaning |
+|---|---|
+| `id` | Local numeric identifier. |
+| `text` | Exact imported hook text. |
+| `canonical` | Lowercased, punctuation-free form used for deduplication. |
+| `source` | Absolute path of the imported source file, kept locally. |
+
+The tool accepts CSV, JSON, JSONL, Markdown, or line-based text. It recognizes
+fields named `hook`, `text`, `headline`, `title`, `opening`, or `copy`; use
+`--column` for another name. It currently stores hook text and file provenance,
+not video binaries, thumbnails, transcripts, creator metrics, or a claim that
+the hook caused a video's performance.
+
+Retrieved hooks are references for studying audience callouts, contrast, proof,
+and sentence flow. The skill then closes the source wording and drafts from the
+user's facts instead of swapping a few nouns into the retrieved line.
 
 Run the copy linter on a draft:
 
@@ -207,7 +284,7 @@ subtitles, identify the repeatable method, label inference clearly, and propose
 a source-study patch. Do not imitate the creator's personality.
 ```
 
-## What is inside
+## Package tree
 
 ```text
 skills/write-scroll-stopping-hooks/
@@ -224,18 +301,8 @@ skills/write-scroll-stopping-hooks/
     └── video-study-protocol.md      how to learn from the next video
 ```
 
-The source studies cover four complementary lines of thought:
-
-- Alex Hormozi: one central argument, with every story and fact serving it.
-- Mino Lee: copy references to learn structure, understand the mechanism, then
-  maximize for one intended viewer.
-- Kallaway: contrast creates curiosity; visuals, words, and sound should carry
-  the same idea.
-- Harry Dry: good copy is concrete, falsifiable, ownable, and supported by a
-  real receipt.
-
 See the [timestamped notes](skills/write-scroll-stopping-hooks/references/source-studies.md)
-for exact boundaries between creator claims, direct observation, and derived
+for the exact boundary between creator claims, direct observation, and derived
 workflow.
 
 ## The anti-slop clause
