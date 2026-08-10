@@ -14,6 +14,7 @@ SKILL = ROOT / "skills" / "write-scroll-stopping-hooks"
 REQUIRED = (
     ROOT / "README.md",
     ROOT / "LICENSE",
+    ROOT / "assets" / "hookmaxxer.png",
     ROOT / "assets" / "logo.svg",
     ROOT / "plugin.yaml",
     ROOT / "__init__.py",

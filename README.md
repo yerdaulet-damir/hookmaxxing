@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="560" alt="Hookmaxxing">
+  <img src="assets/hookmaxxer.png" width="220" alt="Hookmaxxer, the sharp-jawed hook-writing mascot">
 </p>
 
 <h1 align="center">Hookmaxxing</h1>
