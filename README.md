@@ -41,11 +41,11 @@ Before
 5 ways to improve your content strategy
 
 After
-Your content calendar is full. Your camera roll is empty. Start here.
+Your content calendar is full, but your camera roll is empty. Start here.
 ```
 
-The second line recognizes a situation. It creates a visible gap. A creator can
-prove it by showing the calendar and the empty camera roll.
+The second line recognizes a situation, and `but` makes the gap audible. A
+creator can prove it by showing the calendar beside the empty camera roll.
 
 ### Developer content
 
@@ -54,12 +54,12 @@ Before
 How to build better AI agents
 
 After
-Your Telegram bot and terminal agent probably duplicate the same brain.
-This one doesn't.
+Your Telegram bot and terminal agent probably duplicate the same brain,
+but Hermes uses one shared core for both.
 ```
 
-That hook only survives if the body shows the shared core. Hookmaxxing will ask
-for that proof instead of inventing it.
+That hook only survives if the body shows the shared core, so Hookmaxxing asks
+for the architecture diagram instead of inventing proof.
 
 ## The doctrine
 
@@ -95,6 +95,10 @@ perfect percentage.
 - Scores finalists without averaging away fatal problems such as no proof or a
   dishonest payoff.
 - Studies another niche video using a repeatable transcript plus visual protocol.
+- Searches a private local hook bank for mechanisms and structures without
+  committing the corpus or treating retrieved lines as finished copy.
+- Audits the connective tissue between thoughts, including `but`, `because`,
+  `so`, `while`, and `then`, so compression does not turn into clipped AI copy.
 
 The full operating manual lives in
 [`skills/write-scroll-stopping-hooks/SKILL.md`](skills/write-scroll-stopping-hooks/SKILL.md).
@@ -148,6 +152,32 @@ skills/write-scroll-stopping-hooks/
 The folder is self-contained. Keep its `references/` directory beside
 `SKILL.md`.
 
+## Use a large hook bank
+
+If you have a CSV, JSON, JSONL, Markdown, or line-based text collection, import
+it into the local bank:
+
+```bash
+python3 skills/write-scroll-stopping-hooks/scripts/hook_bank.py import hooks.csv
+python3 skills/write-scroll-stopping-hooks/scripts/hook_bank.py stats
+python3 skills/write-scroll-stopping-hooks/scripts/hook_bank.py search \
+  "developer tutorial shared agent core" --limit 20
+```
+
+The default database lives at `~/.hookmaxxing/hooks.sqlite3`. Retrieved hooks
+are references for studying audience callouts, contrast, proof, and sentence
+flow. The skill then drafts from your facts without copying the source line.
+
+Run the copy linter on a draft:
+
+```bash
+python3 skills/write-scroll-stopping-hooks/scripts/lint_copy.py draft.txt
+```
+
+It flags clipped contrasts such as `This one doesn't.`, fragment stacks,
+repeated binary reframes, long dashes, and common AI filler. A warning still
+needs human judgment.
+
 ## Use it
 
 Give the agent real material, even if it is rough:
@@ -183,7 +213,12 @@ a source-study patch. Do not imitate the creator's personality.
 skills/write-scroll-stopping-hooks/
 ├── SKILL.md                         complete operating workflow
 ├── agents/openai.yaml               Codex-facing metadata
+├── scripts/
+│   ├── hook_bank.py                  local corpus import and retrieval
+│   └── lint_copy.py                  clipped-logic and AI-pattern lint
 └── references/
+    ├── hook-bank-protocol.md         safe retrieval from large corpora
+    ├── human-flow-and-anti-slop.md   transitions, rhythm, and AI tells
     ├── pattern-library.md           archetypes, templates, failure modes
     ├── source-studies.md            timestamped source analysis
     └── video-study-protocol.md      how to learn from the next video

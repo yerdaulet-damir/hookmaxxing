@@ -23,6 +23,10 @@ REQUIRED = (
     ROOT / ".agents" / "plugins" / "marketplace.json",
     SKILL / "SKILL.md",
     SKILL / "agents" / "openai.yaml",
+    SKILL / "scripts" / "hook_bank.py",
+    SKILL / "scripts" / "lint_copy.py",
+    SKILL / "references" / "hook-bank-protocol.md",
+    SKILL / "references" / "human-flow-and-anti-slop.md",
     SKILL / "references" / "pattern-library.md",
     SKILL / "references" / "source-studies.md",
     SKILL / "references" / "video-study-protocol.md",
@@ -52,7 +56,7 @@ if not frontmatter:
 header = frontmatter.group(1)
 for expected in (
     "name: write-scroll-stopping-hooks",
-    "version: 1.0.0",
+    "version: 1.1.0",
     "license: MIT",
 ):
     if expected not in header:

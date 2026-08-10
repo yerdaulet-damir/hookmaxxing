@@ -1,7 +1,7 @@
 ---
 name: write-scroll-stopping-hooks
 description: "Use when writing, rewriting, or diagnosing hooks, headlines, titles, opening lines, short-form video scripts, ads, landing-page heroes, social posts, or email subject/opening copy. Builds specific, truthful, visually provable hooks around one exact viewer, one central argument, and one curiosity-producing contrast; includes an evidence-first anti-slop workflow and source-backed hook archetypes."
-version: 1.0.0
+version: 1.1.0
 author: Damir Yerdaulet
 license: MIT
 platforms: [linux, macos, windows]
@@ -38,6 +38,12 @@ Imitate the work: research, observation, selection, proof, iteration, and taste.
 - Read [references/video-study-protocol.md](references/video-study-protocol.md)
   when the user provides new reference videos or asks Hermes to learn a creator's
   method. Follow that protocol before adding new doctrine to this skill.
+- Read [references/human-flow-and-anti-slop.md](references/human-flow-and-anti-slop.md)
+  before delivering publishable copy. It covers connective tissue, sentence
+  rhythm, fragments, fake contrast, transition words, and common AI tells.
+- Read [references/hook-bank-protocol.md](references/hook-bank-protocol.md) when
+  a local hook corpus is available. Search it for mechanisms and structures;
+  never paste a retrieved hook with only the niche nouns changed.
 - Apply the anti-AI construction rules in this skill after drafting the
   surrounding copy. The evidence gates still take precedence over style.
 
@@ -51,7 +57,7 @@ Every publishable hook must pass all five.
    lets the intended person recognize themselves immediately.
 3. **One legible contrast:** establish state A and a surprising state B. The
    gap creates curiosity; vagueness does not.
-4. **One receipt:** show or cite something that makes the premise real—a
+4. **One receipt:** show or cite something that makes the premise real: a
    result, object, quote, graph, screenshot, demonstration, or specific fact.
 5. **Exact payoff:** the body must prove or deliver the promise. Never repair
    weak material with a stronger but false opening.
@@ -104,12 +110,12 @@ Generate at least one truthful candidate from each relevant archetype:
 
 | Archetype | Contrast | Best evidence |
 |---|---|---|
-| Fortune Teller | present → plausible future | emerging behavior or visible change |
-| Experimenter | old method → tested result | demonstration, test, before/after |
-| Teacher | confusion/failure → usable method | compressed lesson with example |
-| Magician | normal sensory pattern → interruption | distinctive visual/audio cue; stack with another frame |
-| Investigator | unknown finding → revealed mechanism | bounded corpus, source, screenshot, artifact |
-| Contrarian | conventional belief → defensible opposing belief | proof strong enough to carry disagreement |
+| Fortune Teller | present to plausible future | emerging behavior or visible change |
+| Experimenter | old method to tested result | demonstration, test, before/after |
+| Teacher | confusion/failure to usable method | compressed lesson with example |
+| Magician | normal sensory pattern to interruption | distinctive visual/audio cue; stack with another frame |
+| Investigator | unknown finding to revealed mechanism | bounded corpus, source, screenshot, artifact |
+| Contrarian | conventional belief to defensible opposing belief | proof strong enough to carry disagreement |
 
 Choose the largest **truthful and instantly legible** gap. Do not choose the
 loudest sentence. Read `pattern-library.md` for templates and failure modes.
@@ -141,7 +147,7 @@ specific noun, comparison, or verifiable observation.
 
 ### 5. Draft in families, not one-offs
 
-Write 12–20 candidates. Generate deliberately:
+Write 12-20 candidates. Generate deliberately:
 
 - 3 concrete observations;
 - 3 specific audience-recognition lines;
@@ -152,6 +158,34 @@ Write 12–20 candidates. Generate deliberately:
 
 Templates are starting blocks, never finished copy. Fill them with the user's
 facts and language. A template containing generic nouns remains generic.
+
+### 5.5 Preserve human connective tissue
+
+Compression must not erase the relationship between thoughts. People use
+small connecting words because they carry logic: `but` marks contrast,
+`because` gives a cause, `so` gives a consequence, `while` holds two conditions
+together, and `then` advances a sequence.
+
+For each pair of adjacent sentences, name the relationship:
+
+```text
+addition | contrast | cause | consequence | sequence | qualification | example
+```
+
+If the relationship matters but the reader has to infer it, merge the
+sentences or add the ordinary connector a person would use aloud. If no
+relationship exists, reorder or cut one of the thoughts.
+
+Do not apply a mechanical ban on `but`, `and`, `so`, or `because`. Ban fake
+reframes and repetitive constructions instead. One natural sentence is often
+stronger than two clipped declarations.
+
+Weak: `Your Telegram bot and terminal agent probably duplicate the same brain. This one doesn't.`
+
+Stronger: `Your Telegram bot and terminal agent probably duplicate the same brain, but Hermes uses one shared core for both.`
+
+The stronger version identifies the subject, preserves the contrast, and names
+the mechanism the body must prove.
 
 ### 6. Maximize in a fixed order
 
@@ -167,15 +201,16 @@ Revise each finalist through these checks:
 7. **Ownability:** could a competitor publish it unchanged? If yes, dig deeper.
 8. **Visual support:** can the premise be shown, not merely announced?
 9. **Read-aloud:** speak it five times. Remove tongue knots and written-sounding setup.
-10. **Compression:** cut any word whose removal does not weaken meaning, rhythm,
-    credibility, or voice.
+10. **Flow:** preserve the connector when it explains how two thoughts relate.
+11. **Compression:** cut any word whose removal does not weaken meaning, logic,
+    rhythm, credibility, or voice.
 
 Concrete does not mean numeric. `A dent in the door` is concrete. `A better
 experience` is not. Numbers are valuable only when sourced and consequential.
 
 ### 7. Score finalists without averaging away fatal flaws
 
-Score 0–2 for each dimension:
+Score 0-2 for each dimension:
 
 | Dimension | 0 | 1 | 2 |
 |---|---|---|---|
@@ -207,7 +242,7 @@ Cut interesting detours that become a second thesis.
 
 ### 9. Publish, measure, and update the corpus
 
-For short-form video, inspect early retention—not total views alone. Log:
+For short-form video, inspect early retention instead of relying on total views alone. Log:
 
 - exact hook wording and first-frame visual;
 - 1-second, 3-second, and 5-second retention when available;
@@ -227,6 +262,12 @@ This skill is not permission to fabricate “human-sounding” authority.
   that event happened and evidence is available.
 - Never invent numbers, customer language, quotes, comments, benchmarks,
   identities, screenshots, case studies, or sensory details.
+- Do not shorten full thoughts into a stack of dramatic fragments. Keep the
+  actor, action, cause, consequence, and any connector the listener needs.
+- Use `but`, `because`, `so`, `while`, `although`, `then`, and similar words
+  when they state a real relationship. Do not sprinkle them randomly as style.
+- Avoid repeated `Not X. Y.`, `X is not Y; it is Z`, and question-answer
+  theatre. State the mechanism in a connected sentence.
 - Avoid abstract claim stacks: `revolutionary`, `game-changing`, `ultimate`,
   `transform`, `unlock`, `elevate`, `powerful`, `seamless`, `future of`.
   Keep one only when a concrete receipt earns it.
@@ -249,14 +290,14 @@ Unless the user requests another format, return:
 ### Recommended hook
 [hook]
 
-Why it works: [viewer + contrast + proof + payoff in 2–4 sentences]
+Why it works: [viewer + contrast + proof + payoff in 2-4 sentences]
 
 First-frame / first-glance proof: [specific visual or evidence]
 
 ### Alternatives
-1. [different archetype] — [hook]
-2. [different archetype] — [hook]
-3. [different archetype] — [hook]
+1. [different archetype]: [hook]
+2. [different archetype]: [hook]
+3. [different archetype]: [hook]
 
 ### Body promise
 [what must be delivered so the hook remains honest]
@@ -283,6 +324,8 @@ not bury the useful answer beneath a framework lecture.
 9. **Premature polish:** sentence craft cannot rescue a divided or unsupported premise.
 10. **False austerity:** the Rule of One allows many facts, stories, and examples
     when all are branches of one trunk.
+11. **Clipped logic:** short sentences sit beside each other without saying
+    whether the relationship is contrast, cause, sequence, or consequence.
 
 ## Verification checklist
 
@@ -295,5 +338,6 @@ not bury the useful answer beneath a framework lecture.
 - [ ] A competitor cannot sign the hook unchanged.
 - [ ] The body pays off every implication.
 - [ ] The line survives five read-aloud passes.
+- [ ] Adjacent thoughts are connected with the words a person would use aloud.
 - [ ] Removing another word would damage meaning, rhythm, credibility, or voice.
-- [ ] The result sounds like this source and creator—not like a hook template.
+- [ ] The result sounds like this source and creator instead of a hook template.

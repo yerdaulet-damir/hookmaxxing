@@ -1,4 +1,4 @@
 interface:
   display_name: "Write Scroll-Stopping Hooks"
   short_description: "Write specific, credible, high-contrast hooks"
-  default_prompt: "Use $write-scroll-stopping-hooks to draft and pressure-test hooks for this content."
+  default_prompt: "Use $write-scroll-stopping-hooks to draft and pressure-test hooks, preserve natural connective tissue, and never invent proof."

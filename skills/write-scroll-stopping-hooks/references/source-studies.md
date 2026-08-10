@@ -569,3 +569,32 @@ The videos do not settle:
 Test those questions with matched bodies, early-retention data, audience quality,
 and promise-payoff retention. Do not promote a creator's marketing number into
 fact merely because the method around it is useful.
+
+## Local short-form reference pack
+
+An additional user-provided archive contained 11 vertical short-form videos,
+local transcripts, and inspected contact sheets. The source URLs and creator
+identities were not preserved, so this pack informs the method but is not a
+public citation set. Do not redistribute the media or present its creator claims
+as independently verified facts.
+
+The useful observations were:
+
+- One 26-second "Content Maxing 101" video puts the text hook on screen at once,
+  enters mid-story, separates voiceover from visuals, recommends iteration, and
+  still says "But yeah, also post consistently." The transition matters: the
+  speaker qualifies one instruction without breaking conversational flow.
+- One video sells access to 100 hooks, while another warns against stealing
+  hooks and teaches curiosity, consequence, audience callout, time compression,
+  and proof as mechanisms. Together they support studying a bank without using
+  it as a copy-paste machine.
+- Several clips demonstrate format families such as green screen, reaction,
+  top-down, whiteboard, listicle, and unusual camera angles. These are delivery
+  options, not evidence that a weak claim will retain attention.
+- The speakers regularly use `and`, `but`, `because`, `so`, and `then` to carry
+  sequential thought. Removing those words would make the transcript shorter
+  but less human and less clear.
+
+Derived rule: preserve the relationship between adjacent thoughts. Compress
+repetition and filler, but keep the ordinary word that carries a real contrast,
+cause, consequence, qualification, or sequence.

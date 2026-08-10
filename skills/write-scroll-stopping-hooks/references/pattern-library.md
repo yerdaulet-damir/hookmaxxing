@@ -17,7 +17,7 @@ payoff.
 
 ## Six contrast archetypes
 
-### Fortune Teller — present versus plausible future
+### Fortune Teller: present versus plausible future
 
 Use when a new object, interface, behavior, or result makes change visible.
 
@@ -26,40 +26,40 @@ Use when a new object, interface, behavior, or result makes change visible.
 
 Today, [current behavior]. Once [specific change] arrives, [bounded consequence].
 
-This looks like [familiar thing]. It is actually the first workable version of [new behavior].
+This resembles [familiar thing] at first, but [visible mechanism] makes [new behavior] possible.
 ```
 
 Failure mode: `This is the future of X` over footage that does not explain why.
 
-### Experimenter — old method versus tested result
+### Experimenter: old method versus tested result
 
 Use when a real test, demonstration, or before/after is available.
 
 ```text
-I tested [specific thing] under [credible condition]. It fixed [problem]—and exposed [limit].
+I tested [specific thing] under [credible condition], and it fixed [problem] while exposing [limit].
 
 We gave [tool/method] [bounded task]. Here is where it worked and where it broke.
 
-I used [old method] for [time]. Then I tried [new method]. [Visible result] changed first.
+I used [old method] for [time], but when I tried [new method], [visible result] changed first.
 ```
 
 Failure mode: promising an experiment without showing a test artifact or result.
 
-### Teacher — confusion/failure versus usable method
+### Teacher: confusion or failure versus a usable method
 
 Use when the material contains a compressed, repeatable lesson.
 
 ```text
 If you are [viewer in situation], do [specific method]. The part most people miss is [mechanism].
 
-You do not need [broad solution]. You need to fix [small causal step].
+If [small causal step] is broken, fix it before adding [broad solution] because [mechanism].
 
-Here is how to [outcome]: [first concrete action], not [common vague advice].
+Start [first concrete action] when you need [outcome] because [specific mechanism].
 ```
 
 Failure mode: `Here are three tips` without a felt problem, proof, or central argument.
 
-### Magician — normal sensory pattern versus interruption
+### Magician: normal sensory pattern versus interruption
 
 Use as a carrier for another archetype. The cue can be a signature phrase,
 unexpected visual, transformation, sound, prop, or physical action.
@@ -70,34 +70,34 @@ unexpected visual, transformation, sound, prop, or physical action.
 
 Failure mode: the interrupt stops attention for a beat but opens no information gap.
 
-### Investigator — unknown finding versus revealed mechanism
+### Investigator: unknown finding versus revealed mechanism
 
 Use when research, a source artifact, a hidden process, or a bounded corpus exists.
 
 ```text
 I studied [bounded corpus]. The same [number] patterns kept appearing.
 
-Everyone notices [surface fact]. The part that explains it is [specific hidden mechanism].
+People notice [surface fact], but [specific hidden mechanism] explains why it happens.
 
-[Entity] gets [result], but not for the reason people repeat.
+[Entity] gets [result], although the repeated explanation misses [specific evidence].
 
 Buried inside [source/artifact] is [finding]. Here is what it changes.
 
-I expected [A]. The evidence points to [B].
+I expected [A], but the evidence points to [B] because [specific receipt].
 ```
 
 Failure mode: `Nobody knows this secret` without naming the search space or showing a receipt.
 
-### Contrarian — conventional belief versus defensible opposite
+### Contrarian: conventional belief versus a defensible alternative
 
 Use when the author genuinely believes B and can prove why A fails.
 
 ```text
-Most [specific audience] do [A]. That is why [specific failure]. Do [B] instead.
+Most [specific audience] do [A], so [specific failure] keeps happening. Use [B] when [condition].
 
-[Common advice] works when [condition]. In [this situation], it causes [visible failure].
+[Common advice] works when [condition], but in [this situation] it causes [visible failure] because [mechanism].
 
-The problem is not [accepted cause]. It is [evidence-backed cause].
+[Visible failure] looks like [accepted cause], but [evidence] traces it to [supported cause].
 ```
 
 Failure mode: choosing the opposite position because disagreement sounds interesting.
@@ -131,9 +131,9 @@ You [specific preparation/action]. By [specific moment], [felt failure].
 
 If you keep [recognizable behavior] even though [undesired result], this is the part to fix.
 
-You are not struggling with [broad label]. You are stuck at [specific moment/mechanism].
+The broad label is [label], but the failure happens at [specific moment] because [mechanism].
 
-This is for the person who [observable situation], not everyone trying to [broad outcome].
+If you [observable situation] while trying to [broad outcome], this addresses [specific friction].
 ```
 
 Avoid demographic placeholders such as `busy founders`, `creators`, or
@@ -148,7 +148,7 @@ After [bounded experience/research], these are the [number] rules that survived.
 
 Here is exactly how to [bounded outcome]: [first step].
 
-So you failed to [outcome]. It is because [specific mechanism], not [generic blame].
+You failed to [outcome] because [specific mechanism], so change [observable step] before trying again.
 
 I get asked how [true result]. The answer starts with [non-obvious concrete step].
 ```
@@ -168,7 +168,10 @@ Then run these edits:
 
 - Replace abstract nouns with objects or actions.
 - Replace adjectives with a fact, comparison, or demonstration.
-- Split `and`: it often hides a second idea.
+- Inspect `and`: split it when it hides a second argument, but keep it when it
+  connects two parts of one spoken thought.
+- Preserve `but`, `because`, `so`, `while`, and other connectors when they make
+  the contrast, cause, consequence, or sequence easier to hear.
 - Prefer parallel shapes when comparing A and B.
 - Let line one create a question that line two answers or sharpens.
 - Remove a sentence from the paragraph. If nothing breaks, it did not belong.
@@ -227,7 +230,7 @@ Before: `Here is how to become more consistent.`
 
 Diagnosis: category label; no recognizable moment or evidence.
 
-Rewrite shape: `You make the plan at night. The plan dies at [specific moment]. Fix [causal step] first.`
+Rewrite shape: `You make the plan at night, but it dies at [specific moment] because [cause]. Fix [causal step] first.`
 
 ### Unsupported investigator
 
